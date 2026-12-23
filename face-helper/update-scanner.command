@@ -1,7 +1,7 @@
 #!/bin/bash
 # Switches the Mac Studio face scanner to the new (ArcFace) engine.
 # Double-click to run. Safe to run again.
-HELPER="$HOME/code/mikeandxan-face-helper"
+HELPER="$HOME/code/personal/wedding/wedding-face-helper"
 PLIST="$HOME/Library/LaunchAgents/com.mikeandxan.facehelper.plist"
 cd "$HELPER" || exit 1
 echo ""

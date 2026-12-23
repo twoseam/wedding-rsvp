@@ -38,7 +38,7 @@ SAME_IN_VIDEO = 0.5     # cosine: same person seen again in one video
 THUMB_EDGE = 800        # gallery tile image size (long edge)
 WEB_EDGE = 2048         # web-size copy shown when a photo is opened (same as the portfolio)
 FFMPEG = shutil.which('ffmpeg') or '/opt/homebrew/bin/ffmpeg'
-UPDATE_BASE = 'https://raw.githubusercontent.com/twoseam/mikeandxan-rsvp/master/face-helper/'
+UPDATE_BASE = 'https://raw.githubusercontent.com/twoseam/wedding-rsvp/master/face-helper/'
 UPDATE_FILES = ['helper.py', 'faces_engine.py', 'requirements.txt', 'run.sh']
 
 
