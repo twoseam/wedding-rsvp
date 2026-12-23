@@ -1,4 +1,6 @@
-# mikeandxan-rsvp
+# wedding-rsvp
+
+Repo renamed from `mikeandxan-rsvp` (Dec 23, 2026). The Cloudflare Worker and database keep the old name `mikeandxan-rsvp` — do not change those.
 
 RSVP + guest-list backend for [mikeandxan.com](https://mikeandxan.com), Michael & Alexandria's wedding site.
 
